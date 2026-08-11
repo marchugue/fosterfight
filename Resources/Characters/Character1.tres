@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://msthuhy35slb"]
+
+[ext_resource type="Resource" uid="uid://p3oonicyyfwj" path="res://Resources/Attacks/fighter/light_punch.tres" id="1_pt1rh"]
+[ext_resource type="Script" uid="uid://e2mh4gr6rbja" path="res://Scripts/Character/CharacterData.cs" id="1_qiepk"]
+[ext_resource type="Resource" uid="uid://x8nhw7j15yf3" path="res://Resources/Attacks/fighter/heavy_punch.tres" id="2_xuq11"]
+[ext_resource type="Resource" uid="uid://ck7oa0jppwt0x" path="res://Resources/Attacks/fighter/uppercut.tres" id="3_f4hbu"]
+[ext_resource type="SpriteFrames" uid="uid://xjrcujngnpis" path="res://Assets/Animations/character1/v1.tres" id="4_xuq11"]
+
+[resource]
+script = ExtResource("1_qiepk")
+DisplayName = "figther"
+ScenePath = "uid://bt7mtcs5a8xbi"
+Attack1Data = ExtResource("1_pt1rh")
+Attack2Data = ExtResource("2_xuq11")
+Attack3Data = ExtResource("3_f4hbu")
+Frames = ExtResource("4_xuq11")
+metadata/_custom_type_script = "uid://e2mh4gr6rbja"

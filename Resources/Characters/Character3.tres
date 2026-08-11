@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://cenkrskjhnduc"]
+
+[ext_resource type="Resource" uid="uid://crxiir6k3ye4i" path="res://Resources/Attacks/shinobi/slash.tres" id="1_4gaje"]
+[ext_resource type="Resource" uid="uid://jq6dxtdws707" path="res://Resources/Attacks/shinobi/slash2.tres" id="2_3gpwj"]
+[ext_resource type="Resource" uid="uid://dr8iemjksrnsd" path="res://Resources/Attacks/shinobi/slash3.tres" id="3_l3eaj"]
+[ext_resource type="SpriteFrames" uid="uid://cch232fcpupd1" path="res://Assets/Animations/character3/v1.tres" id="4_sekor"]
+[ext_resource type="Script" uid="uid://e2mh4gr6rbja" path="res://Scripts/Character/CharacterData.cs" id="5_fb1vi"]
+
+[resource]
+script = ExtResource("5_fb1vi")
+DisplayName = "fighter"
+ScenePath = "uid://xjnj047j7fg6"
+Attack1Data = ExtResource("1_4gaje")
+Attack2Data = ExtResource("2_3gpwj")
+Attack3Data = ExtResource("3_l3eaj")
+Frames = ExtResource("4_sekor")
+metadata/_custom_type_script = "uid://e2mh4gr6rbja"

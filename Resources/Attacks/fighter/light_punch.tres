@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AttackData" format=3 uid="uid://p3oonicyyfwj"]
+
+[ext_resource type="SpriteFrames" uid="uid://xjrcujngnpis" path="res://Assets/Animations/character1/v1.tres" id="1_qe33e"]
+[ext_resource type="Script" uid="uid://bk4p6vncru1sn" path="res://Scripts/Character/AttackData.cs" id="2_e720v"]
+[ext_resource type="AudioStream" uid="uid://byj0rgagj3cpe" path="res://Assets/Audio/SFX/character1punch/punch.mp3" id="2_l56pk"]
+
+[resource]
+script = ExtResource("2_e720v")
+SpriteAnimationName = "attack_1"
+CustomSpriteFrames = ExtResource("1_qe33e")
+AttackSpeed = 2.0
+HitboxDuration = 3
+SfxOnStart = ExtResource("2_l56pk")
+Damage = 45.0
+Knockback = 80.0
+Hitstun = 1.0
+Effect = 2
+Cooldown = 0.2

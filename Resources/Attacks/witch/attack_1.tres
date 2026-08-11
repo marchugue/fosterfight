@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="AttackData" format=3 uid="uid://d4lqbifjc618w"]
+
+[ext_resource type="SpriteFrames" uid="uid://ed0eha42j44p" path="res://Assets/Animations/character4/v1.tres" id="1_a6acm"]
+[ext_resource type="Script" uid="uid://bk4p6vncru1sn" path="res://Scripts/Character/AttackData.cs" id="2_b5es3"]
+
+[resource]
+script = ExtResource("2_b5es3")
+SpriteAnimationName = "attack_1"
+CustomSpriteFrames = ExtResource("1_a6acm")
+AttackSpeed = 0.5
+HitboxStartFrame = 4
+HitboxDuration = 1
+Damage = 50.0
+Knockback = 50.0
+Hitstun = 0.3
+EnergyGainedOnHit = 10.0

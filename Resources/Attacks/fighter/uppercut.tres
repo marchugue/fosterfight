@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AttackData" format=3 uid="uid://ck7oa0jppwt0x"]
+
+[ext_resource type="SpriteFrames" uid="uid://xjrcujngnpis" path="res://Assets/Animations/character1/v1.tres" id="1_8knmv"]
+[ext_resource type="AudioStream" uid="uid://byj0rgagj3cpe" path="res://Assets/Audio/SFX/character1punch/punch.mp3" id="2_q71om"]
+[ext_resource type="Script" uid="uid://bk4p6vncru1sn" path="res://Scripts/Character/AttackData.cs" id="3_gos3k"]
+
+[resource]
+script = ExtResource("3_gos3k")
+Type = 2
+SpriteAnimationName = "uppercut"
+CustomSpriteFrames = ExtResource("1_8knmv")
+HitboxStartFrame = 3
+HitboxDuration = 1
+SfxOnStart = ExtResource("2_q71om")
+Damage = 100.0
+Knockback = 100.0
+Hitstun = 2.0
+Effect = 1
+Cooldown = 2.0

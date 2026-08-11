@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AttackData" format=3 uid="uid://crxiir6k3ye4i"]
+
+[ext_resource type="SpriteFrames" uid="uid://cch232fcpupd1" path="res://Assets/Animations/character3/v1.tres" id="1_hhrnr"]
+[ext_resource type="AudioStream" uid="uid://cd7kkpam74k4x" path="res://Assets/Audio/SFX/character2/musicholder-sword-sound-260274.mp3" id="2_ch278"]
+[ext_resource type="Script" uid="uid://bk4p6vncru1sn" path="res://Scripts/Character/AttackData.cs" id="3_36nvm"]
+
+[resource]
+script = ExtResource("3_36nvm")
+CustomSpriteFrames = ExtResource("1_hhrnr")
+AttackSpeed = 2.0
+HitboxStartFrame = 4
+SfxOnStart = ExtResource("2_ch278")
+Damage = 30.0
+Knockback = 60.0

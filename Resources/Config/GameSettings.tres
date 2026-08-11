@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="GameSettingsData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Utilities/GameSettingsData.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+RoundsToWinMatch = 2
+RoundTimeSeconds = 99.0
+MasterVolume = 1.0
+MusicVolume = 0.8
+SfxVolume = 1.0
+Fullscreen = false
+ScreenShakeEnabled = true
